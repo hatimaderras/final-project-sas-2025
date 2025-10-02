@@ -77,11 +77,12 @@
         int n;
         int i;
    do{
-
+    printf("---------------------------\n");
        printf("1/Creation de profil\n");
        printf("2/Modification du profil\n");
        printf("3/Consultation du profil\n");
         printf("0/return\n");
+    printf("---------------------------\n");
         scanf("%d",&choice);
         switch(choice){
      case 1:
@@ -115,9 +116,11 @@ if(depot>0){
      int choice;
   do{
        int choice;
-   printf("1/Consultation du solde:\n");
-   printf("2/ DEpot d'argent:\n");
-    printf("0/ to return:\n");
+       printf("---------------------------\n");
+       printf("1/Consultation du solde:\n");
+       printf("2/ DEpot d'argent:\n");
+       printf("0/ to return:\n");
+       printf("---------------------------\n");
    scanf("%d",&choice);
    switch(choice){
   case 1:
@@ -138,11 +141,12 @@ if(depot>0){
 void productMenu(){
     int choice;
  do{
-
+     printf("---------------------------\n");
     printf("1/affichage catalogue\n");
     printf("2/recherche produit\n");
     printf("3/tri des produits par prix ou alphabetique:\n");
     printf("0/return:\n");
+    printf("---------------------------\n");
     scanf("%d",&choice);
     switch(choice){
     case 1:
@@ -225,9 +229,12 @@ void triByAlpha(){
     void menutri(){
         int choice;
         do{
+                printf("---------------------------\n");
         printf("tri by prix or alphabetic?\n");
         printf("1/tri by prix:\n");
         printf("2/tri by alphabetec/\n");
+        printf("0/return:\n");
+        printf("---------------------------\n");
         scanf("%d",&choice);
     switch(choice){
     case 1:
@@ -251,7 +258,7 @@ void buy(int i){
 
     prixFinal=produit[i].prix*number;
 
-    if(pro.solde>=prixFinal&&produit[i].stock>0){
+    if(pro.solde>=prixFinal&&produit[i].stock>=number){
 
         pro.solde=pro.solde-prixFinal;
 
